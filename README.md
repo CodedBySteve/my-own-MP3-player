@@ -1,14 +1,12 @@
-# SolPod-MP3
-A starter project for the development of an MP3 device with additional features usually found in dj decks, with distinctive physical designs in plan comparing different from the market. This means the device will not only play music but let you modify it and mix it to make your own "dj" performance, allowing you to modify music that is expressed into your likings..
+# My-own-MP3-Player
+A personal project based on my ambitious and passion to build my own MP3 player along with unique features to distinguish from existing MP3s in the market, but design will take inspirations from them on the base level, but as its further developed it will take a unique look based on 2000s fashion, style and aesthetics art style eras, including fictional/concept designs.
 
-## Features:
-* MP3 player basic features:
-  * Play
-  * Pause
-  * Next
-  * Previous
-  * playlists
-  * imports
-  * downloads
-  * etc...
-* dj deck essential features: (researching and exploring this topic...)
+*** As of now there won't be much information to add in here, but will write down the tasks that I'm working to track progress
+
+##List of technologies being used:
+* QT Creator
+* yoctoBuild
+
+## Tasks Done: 
+* Building basic MP3 player software ✅
+* Build base UI design 
