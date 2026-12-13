@@ -3,7 +3,7 @@ A personal project based on my ambitious and passion to build my own MP3 player 
 
 *** As of now there won't be much information to add in here, but will write down the tasks that I'm working to track progress
 
-##List of technologies being used:
+## List of technologies being used:
 * QT Creator
 * yoctoBuild
 
